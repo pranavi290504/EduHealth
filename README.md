@@ -5,10 +5,10 @@ EduHealth is a web-based platform that provides users with educational and healt
 📁 Project Structure
 
 eduhealth/
-├── doctor/             # Doctor service module
-├── tutor/              # Tutor service module
-├── eduhealth-main/     # Main interface (React)
-├── my-admin-interface/ # Admin interface
+├── doctor/             
+├── tutor/
+├── eduhealth-main/
+├── my-admin-interface/
 ├── node_modules/
 ├── README.md
 ├── package.json
